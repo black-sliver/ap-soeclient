@@ -25,7 +25,7 @@ jobs:
 
       - name: Build
         run: |
-          ./build-native.sh
+          ./scripts/build-native.sh
 
       - name: Store Build
         uses: actions/upload-artifact@v7.0.2
@@ -59,7 +59,7 @@ jobs:
 
       - name: Build Static
         run: |
-          ./build-native.sh static
+          ./scripts/build-native.sh static
 
       - name: Store Build
         uses: actions/upload-artifact@v7.0.2

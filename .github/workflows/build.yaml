@@ -45,7 +45,7 @@ jobs:
           submodules: recursive
 
       - name: Install MSYS ${{matrix.sys}} + gcc
-        uses: msys2/setup-msys2@v2
+        uses: msys2/setup-msys2@44f5200f40cc9c28b5d3fdc83540783f92d61f5e  # v2.35.0
         with:
           msystem: clang64  # ucrt64 does not work currently, see https://github.com/msys2/MINGW-packages/issues/31015
           # update: true

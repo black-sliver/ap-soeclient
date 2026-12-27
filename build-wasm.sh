@@ -56,7 +56,7 @@ if [[ "$1" != "debug" ]]; then
   echo -e "# nlohman::json library\n" >> "$BUILD_DIR/CREDITS"
   cat "subprojects/json/LICENSE.MIT" >> "$BUILD_DIR/CREDITS"
   echo -e "\n" >> "$BUILD_DIR/CREDITS"
-  echo -e "# valijson libaray\n" >> "$BUILD_DIR/CREDITS"
+  echo -e "# valijson library\n" >> "$BUILD_DIR/CREDITS"
   cat "subprojects/valijson/LICENSE" >> "$BUILD_DIR/CREDITS" 
   
   OLD_CWD=`pwd`

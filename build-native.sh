@@ -44,7 +44,7 @@ if [[ "$1" == "static" ]]; then
 fi
 
 if [[ "$OS_NAME" == "windows" ]]; then
-  LIBS="$LIBS -lcrypt32 -lws2_32"
+  LIBS="$LIBS -lcrypt32 -lws2_32 -lbcrypt"
 else
   EXTRA="$EXTRA -flto"
 fi

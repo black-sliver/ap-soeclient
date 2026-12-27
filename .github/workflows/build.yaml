@@ -47,10 +47,9 @@ jobs:
       - name: Install MSYS ${{matrix.sys}} + gcc
         uses: msys2/setup-msys2@v2
         with:
-          msystem: mingw64
+          msystem: ucrt64
           # update: true
-          pacboy: openssl:p pkg-config:p gcc:p binutils:p advancecomp:p
-          install: mingw-w64-x86_64-7zip
+          pacboy: openssl:p pkg-config:p gcc:p binutils:p advancecomp:p 7zip:p
 
       - name: Build Static
         run: |

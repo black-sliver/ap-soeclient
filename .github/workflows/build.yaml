@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
 
@@ -24,7 +24,7 @@ jobs:
           ./build-native.sh
 
       - name: Store Build
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: soeclient_ubuntu-22-04_amd64
           path: build/*.tar.xz
@@ -40,7 +40,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
 
@@ -56,7 +56,7 @@ jobs:
           ./build-native.sh static
 
       - name: Store Build
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: soeclient_win64
           path: build/*.zip

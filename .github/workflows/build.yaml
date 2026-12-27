@@ -47,7 +47,7 @@ jobs:
       - name: Install MSYS ${{matrix.sys}} + gcc
         uses: msys2/setup-msys2@v2
         with:
-          msystem: ucrt64
+          msystem: clang64  # ucrt64 does not work currently, see https://github.com/msys2/MINGW-packages/issues/31015
           # update: true
           pacboy: openssl:p pkg-config:p gcc:p binutils:p advancecomp:p 7zip:p
 
